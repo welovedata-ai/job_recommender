@@ -7,7 +7,9 @@ import requests
 import json
 
 # API endpoint
-API_URL = "jobrecommender-production-bf57.up.railway.app/search-jobs"
+# Change this to test against Railway production or local
+API_URL = "https://jobrecommender-production-bf57.up.railway.app"  # Railway production
+# API_URL = "http://localhost:8000"  # Local development
 
 # Sample resume data
 sample_resume = """

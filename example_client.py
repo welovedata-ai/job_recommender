@@ -7,24 +7,37 @@ import requests
 import json
 
 # API endpoint
-API_URL = "http://localhost:8000"
+# Change this to test against Railway production or local
+API_URL = "https://jobrecommender-production-bf57.up.railway.app"  # Railway production
+# API_URL = "http://localhost:8000"  # Local development
 
-# Example resume
+# Example resume (dummy data for demonstration)
 example_resume = """
-Victoria Emerson PGCE, BA (Hons), RITTech, MCIPD
-Chief Operating Officer with 20 years of experience in learning and development,
-technology, and quality assurance, specialising in digital commercial education.
+Sarah Johnson
+Data Analyst & Business Intelligence Specialist
+Email: sarah.johnson@example.com
+
+Profile:
+Results-driven Data Analyst with 5 years of experience in business intelligence,
+data visualisation, and statistical analysis. Proven ability to transform complex
+data into actionable insights.
 
 Technical Skills:
-- Python, SQL
+- Python, SQL, R
 - Data Cleaning, Data Mining, Data Visualisation
 - Machine Learning
-- Power BI
-- LLM Developer
+- Power BI, Tableau
+- Statistical Analysis
+- Excel (Advanced)
+
+Experience:
+- Led BI initiatives improving reporting efficiency by 40%
+- Developed dashboards for executive decision-making
+- Implemented automated data pipelines
 
 Education:
-- MSc Artificial Intelligence, University of Hull (working towards PT)
-- Data Analyst Level 4, Distinction
+- MSc Data Science, University of London
+- BSc Mathematics, University of Bristol
 """
 
 

@@ -1,0 +1,20 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# Shell scripts should always use LF (Unix line endings)
+*.sh text eol=lf
+
+# Windows scripts should use CRLF
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Python files use LF
+*.py text eol=lf
+
+# Docker files use LF
+Dockerfile text eol=lf
+docker-compose*.yml text eol=lf
+
+# Markdown and docs use LF
+*.md text eol=lf
+

@@ -70,6 +70,18 @@ async def health_check():
     return {"status": "healthy"}
 
 
+@app.get("/debug/env-check")
+async def env_check():
+    """Debug endpoint to check if environment variables are set (remove in production)"""
+    import os
+    return {
+        "openai_key_set": bool(os.getenv("OPENAI_API_KEY")),
+        "openai_key_length": len(os.getenv("OPENAI_API_KEY", "")) if os.getenv("OPENAI_API_KEY") else 0,
+        "firecrawl_key_set": bool(os.getenv("FIRECRAWL_API_KEY")),
+        "firecrawl_key_length": len(os.getenv("FIRECRAWL_API_KEY", "")) if os.getenv("FIRECRAWL_API_KEY") else 0
+    }
+
+
 @app.post("/search-jobs", response_model=JobSearchResponse)
 async def search_jobs(request: JobSearchRequest):
     """

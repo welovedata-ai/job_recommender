@@ -273,157 +273,105 @@ And the following job listings:
     return results
 
 
-# Default resume for testing
+# Default resume for testing (dummy data for demonstration purposes)
 resume_paste = """"
-Victoria Emerson PGCE, BA (Hons), RITTech, MCIPD, Dip. RSA, Sac. Dip, MInstILM, FCMI
-19 Willow Green, Coalville, Leicestershire LE67 4SZ
-Mob: 07904 762 103 | victoriaemersonuk@outlook.com 
-LinkedIn Profile | We Love Data and AI (LMS)
+Jane Smith
+Senior Data Scientist & AI Engineer
+Email: jane.smith@example.com | Phone: +44 7700 900000
+London, United Kingdom | LinkedIn: linkedin.com/in/janesmith
 
-Profile
+PROFESSIONAL SUMMARY
 
+Accomplished Data Scientist with 8+ years of experience in machine learning, artificial intelligence, and data analytics. 
+Proven track record of developing innovative AI solutions, building predictive models, and leading data-driven initiatives. 
+Expertise in Python, SQL, and cloud technologies with a strong focus on delivering business value through advanced analytics.
 
-Dynamic Chief Operating Officer with 20 years of experience in learning and development, technology, and quality assurance, specialising in digital commercial education and government-funded programmes. Renowned for surpassing Ofsted and other accreditation standards, I bring a wealth of knowledge in developing and delivering both in-person and online training courses. My significant achievements in e-learning and automation underscore my commitment to innovation. As a seasoned Lead IQA and End-Point Assessor, I uphold rigorous quality assurance standards, driving innovative solutions in technology development, including AI, Machine Learning, Data Analytics, and Data Science. My exceptional ability to conduct internal quality reviews, lead standardisation, and develop quality improvement plans sets me apart. As an experienced Data Analyst, I excel at transforming data into compelling stories and delivering real-time digital solutions that resonate with diverse stakeholders. My expertise lies in distilling complex data into understandable and engaging formats, bridging the gap between technical data analysis and accessible communication.
+TECHNICAL SKILLS
 
-Technical Skills 
+Programming & Tools:
+• Python (NumPy, Pandas, Scikit-learn, TensorFlow, PyTorch)
+• SQL, R, JavaScript
+• Git, Docker, CI/CD
+• Data Visualisation (Tableau, Power BI, Matplotlib, Seaborn)
 
+Machine Learning & AI:
+• Machine Learning (Supervised & Unsupervised Learning)
+• Deep Learning (Neural Networks, CNNs, RNNs, Transformers)
+• Natural Language Processing (NLP)
+• Computer Vision
+• Large Language Models (LLMs)
+• Model Deployment & MLOps
 
-•	Statistics
-•	Python, SQL
-•	Data Cleaning
-•	Data Mining
-•	Data Visualisation
-•	Cloud Computing
-•	Automation	•	Advanced Proficiency in Microsoft Office 365 and Copilot
-•	Machine Learning
-•	Power BI 
-•	Creating Dashboard and/or Reports
-•	LLM Developer	•	Critical and Analytical Thinking Skills
-•	Excellent Written and Verbal Communication Skills
-•	Critical Thinking Skills
-•	Leadership and AI
-•	Ofsted Nominee
-Academic and Extracurricular Activities 
+Cloud & Big Data:
+• AWS (SageMaker, EC2, S3, Lambda)
+• Azure (ML Studio, Data Factory)
+• Google Cloud Platform (BigQuery, Vertex AI)
+• Spark, Hadoop
+• Data Warehousing
 
+PROFESSIONAL EXPERIENCE
 
-•	MSc Artificial Intelligence, University of Hull (working towards PT)
-•	Undertaking End Point Assessment (RQF), SL Training Limited, 2024
-•	Data Analyst Level 4, Distinction, Projecting Success, 2023
-•	Diploma in Leadership and AI, Institute of Leadership and AI 2023
-•	ILM Level 5 Diploma in Strategic Leadership and Management, Impellus 2024
-•	Cert Ed (Post Graduate Certificate in Education), Nottingham Trent University, Sep’ 2013
-•	Professional Post Graduate Certificate in Educational Studies, Nottingham Trent University, Sep’ 2010
-•	Bachelor’s Degree (with Honours) in Education, Nottingham Trent University, Sept’ 2009
-•	Safeguarding and Safer Recruitment, ETF, 2023
-•	Advancing Equality in Further Education and Employment, ETF, 2023
-•	Consent for Staff (TSN), The Skills Network, 2023
-•	Benefits Management in Projects, Programmes and Portfolios, bsi., 2023
-•	Prevent Certifications (Awareness and Referrals), Home Office, 2023
-•	Designated Safeguarding Lead (DSL) Level 3, 2023
-•	Certificate in Understanding Mental Health Care Level 3, Online Learning College, 2019 
-•	Nutrition and Wellbeing Level 4, Future Fit, 2022
-•	AIQ Level 3 Certificate in Personal Training, ICON Training, 2019
-•	AELP End Point Assessor Certificate (EPA), Innovate Awards, 2018
-•	Health and Safety for Supervisors & Instructor Level 3, ITG Training, 2015
-•	Safeguarding for Children and Vulnerable Adults Instructor Award, ITG Training, 2015
-•	Level 4 Certificate in Lead Internal Quality Assurer (TAQA), HABC, 2015
-•	Edexcel Level 4 BTEC Pro Award Teaching Employability Skills, Deloitte, 2008
-•	A1 Assessor Award, New College Nottingham, 2007
-•	7407 Introduction to Teaching Award, New College Nottingham, 2007
-•	Level 4 Diploma in Business & Administration, Stephenson College, 2002
-•	Level 3 Certificate in ICT, Stephenson College, 2001
-•	GCSEs: Eight achieved, including English, grades A-C, Hind Leys Community College, 1998
+Senior Data Scientist
+TechCorp Solutions, London, UK
+January 2021 – Present
 
+• Led development of recommendation system serving 2M+ users, improving engagement by 35%
+• Built and deployed ML models for fraud detection, reducing false positives by 40%
+• Architected end-to-end ML pipeline on AWS, reducing model deployment time from weeks to days
+• Mentored team of 5 junior data scientists and conducted regular knowledge-sharing sessions
+• Collaborated with product and engineering teams to integrate AI solutions into core products
+• Implemented A/B testing framework to measure impact of ML models on business metrics
 
-			
-Work Experience
-			
+Data Scientist
+DataInsights Ltd, Manchester, UK
+March 2018 – December 2020
 
-April 2024-Present 
-Academy 4PM, Pearson, Accelerate People, SIAS
-Freelance Learning and Development Consultant 
+• Developed predictive models for customer churn, achieving 85% accuracy and saving £500K annually
+• Created automated reporting dashboards using Python and Power BI for C-level executives
+• Performed advanced statistical analysis on large datasets (10M+ records) to identify business opportunities
+• Implemented data quality framework, improving data accuracy by 30%
+• Led migration of analytics infrastructure to cloud (AWS), reducing costs by 25%
 
-•	End Point Assessment specialist (Examiner) in Data Analytics, Data Technician, Data Engineering, Machine Learning, Digital Product Manager, DevOps, and Software Developer.
-•	External Quality Assurer and Subject Matter Expert for AI qualifications at SIAS.
-•	Global AI Academy Tutor for Pfizer.
-•	QA and AI Tutor at AI Certs™.
-•	Artificial Intelligence (AI) Student Ambassador – University of Hull.
-•	Further and Higher Education Consultant.
-•	Curriculum Specialist and Coach.
-•	Digital and Applied AI Consultant.
-•	Founder of We Love Data and AI – e-Learning specialist.
+Junior Data Analyst
+Analytics Pro, Birmingham, UK
+June 2016 – February 2018
 
-June 2020 – April 2024	
-Projecting Success
-Chief Operating Officer (COO)
+• Conducted exploratory data analysis and created visualisations to support business decisions
+• Built SQL queries and ETL pipelines to extract insights from multiple data sources
+• Developed automated reports reducing manual reporting time by 60%
+• Collaborated with stakeholders to understand requirements and deliver actionable insights
 
-Further and Higher Education
-•	Successfully managed Digital Apprenticeship provision as the Ofsted Nominee, leading to a Grade 2 (Good) in 2023. This role involved overseeing the complete inspection process, including curriculum, quality assurance, compliance, leadership, and direct engagement with Ofsted standards and procedures.
-•	Managed a diverse portfolio of commercial and funded training programs for 4 years, valued at £3.6M, ensuring high-quality delivery and financial efficiency.
-•	Oversaw the Self-Assessment Report (SAR)/Quality Improvement Plan (QIP) and strategically enhanced our Governance Board by recruiting an acting Ofsted Inspector.
-•	Established Teacher and Lead Quality Assurer in Data Analytics, Data Science, and Applied AI on Level 3 to Level 7 Apprenticeship Programmes with Grade 1 OTLAs.
-•	Safeguarding and Prevent Specialist.
-•	Developed and designed e-learning in Data Analytics, Data Science and Applied AI, achieving APMG approval in 2023.
-•	Change Manager – Initiated positive change to enhance outcomes for the Provider and Apprentices.
+EDUCATION
 
-Data Analytics, Data Science, and AI:
-•	Performed key data analytics and statistical analytics on organisational data to make data-driven decisions.
-•	Developed machine learning models such as linear regression and time series forecasting to identify key patterns and trends in data, to predict future outcomes.
-•	Deployed AI into business systems such as dynamic AI Agents to support operations.
-•	Outsourced to external stakeholders to perform data literacy assessments to recommend and deploy data-driven solutions.
-•	Supported in the organisation’s data architecture and improved pipelines for more efficient data flows in Microsoft Azure.
-•	Developed software for internal and external stakeholders.
-•	Streamlined operational processes through the implementation of advanced automation techniques, significantly enhancing efficiency and productivity within the team.
+MSc in Artificial Intelligence
+University of Edinburgh, Edinburgh, UK
+2015 – 2016
+Distinction | Thesis: Deep Learning Applications in Healthcare
 
-Curriculum Development
-•	Designed and implemented apprenticeship curricula in Data Technician Level 3, Data Analyst Level 4, and Artificial Intelligence Level 7, significantly improving success rates from 49% to 93%, highlighting curriculum excellence and alignment with industry standards.
-•	Created and received highly positive feedback for commercial courses, reflecting a strong understanding of learner and client needs.
-•	Developed and gained approval for training programs by APMG for international delivery.
+BSc in Computer Science
+University of Manchester, Manchester, UK
+2012 – 2015
+First Class Honours
 
-Equality, Diversity, and Inclusion (EDI) Initiatives:
-•	Embedded EDI principles in recruitment and HR practices, contributing to a more inclusive and diverse workplace environment.
+CERTIFICATIONS
 
+• AWS Certified Machine Learning – Specialty (2023)
+• Google Cloud Professional Data Engineer (2022)
+• TensorFlow Developer Certificate (2021)
+• Microsoft Certified: Azure AI Engineer Associate (2021)
 
+PROJECTS & ACHIEVEMENTS
 
-Partnerships and Events:
-•	Spearheaded numerous client-facing events, including Data and AI Hackathons, with ~300 guests and key stakeholders. Successfully delivered numerous lunch and learn initiatives (AI Adventures) to internal and external stakeholders.
+• Published 3 research papers on NLP and computer vision in peer-reviewed conferences
+• Won Best Innovation Award at company hackathon for developing AI chatbot prototype
+• Open-source contributor to scikit-learn and pandas libraries
+• Speaker at Data Science London meetups and PyData conferences
 
-2018-2021
-Innovate Awards & Active IQ (Freelance)
-EQA and End Point Assessor
+PROFESSIONAL MEMBERSHIPS
 
-•	Freelance EQA and End Point Assessor in numerous standards including: Team Leader/Supervisor, Operations/Departmental Manager, Customer Service Practitioner and Specialist, Business Administrator, Leisure Team Member, Leisure Duty Manager, Community Activator Coach and Personal Trainer.
-
-2018-2020 	
-ICON Training, Remote Working
-Curriculum and Quality Manager
-•	Integral member of the Senior Leadership Team, providing strategic advice on EFSA and Ofsted regulations.
-•	Led talent acquisition for the curriculum team, enhancing workforce diversity and specialisation.
-•	Implemented innovative e-learning solutions addressing global training needs.
-2015 - 2018	
-Middleton Murray, London
-Internal Quality Assurance Manager
-•	Oversaw quality assurance across various business areas, including recruitment and digital marketing.
-•	Championed teacher training programs and EDI initiatives, driving organisational compliance and inclusivity.
-2009 - 2015	
-RME Consultancy Limited, Leicester
-Curriculum and Quality Manager
-•	Led curriculum design and quality assurance, aligning training with business goals.
-•	Coordinated Matrix Assessment accreditation and managed a national training team.
-•	Achieved £1.8M in funding through successful bids, demonstrating financial acumen.
-2005 – 2009
-New College Nottingham, Nottingham
-Teacher/Coach in Business, IT, English and Maths
-
-1998 – 2005 Godkin & Co Chartered Accountants - Trainee Account Manager
-
-Memberships
-
-
-•	Chartered Institute for IT for IT Technicians - Member
-•	Chartered Institute of Personnel Development (CIPD) – Member
-•	Chartered Management Institute (CMI) – Fellow
-•	Institute of Leadership and Management (ILM) - Member
+• Member, British Computer Society (BCS)
+• Member, Institute of Analytics (IoA)
+• Member, Association for Computing Machinery (ACM)
 
 """
 

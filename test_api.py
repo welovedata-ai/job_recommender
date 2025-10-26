@@ -7,7 +7,7 @@ import requests
 import json
 
 # API endpoint
-API_URL = "http://localhost:8000"
+API_URL = "jobrecommender-production-bf57.up.railway.app/search-jobs"
 
 # Sample resume data
 sample_resume = """
